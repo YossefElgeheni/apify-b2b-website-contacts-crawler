@@ -1,0 +1,59 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Summary of enriched domain contact details and social channels.",
+      "transformation": {
+        "fields": [
+          "domain",
+          "organizationName",
+          "emails",
+          "phones",
+          "whatsappLinks",
+          "linkedin",
+          "instagram",
+          "pagesCrawled"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "organizationName": {
+            "label": "Organization",
+            "format": "text"
+          },
+          "emails": {
+            "label": "Emails",
+            "format": "array"
+          },
+          "phones": {
+            "label": "Phones",
+            "format": "array"
+          },
+          "whatsappLinks": {
+            "label": "WhatsApp",
+            "format": "array"
+          },
+          "linkedin": {
+            "label": "LinkedIn",
+            "format": "link"
+          },
+          "instagram": {
+            "label": "Instagram",
+            "format": "link"
+          },
+          "pagesCrawled": {
+            "label": "Pages",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}

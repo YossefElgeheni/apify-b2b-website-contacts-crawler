@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Enriched B2B Website Contacts",
+  "description": "Deduplicated emails, phones, WhatsApp, Telegram, and social profiles extracted from target company websites.",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "B2B Contacts Table",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "dataset": {
+      "type": "string",
+      "title": "Full Dataset (JSON / CSV / Excel)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

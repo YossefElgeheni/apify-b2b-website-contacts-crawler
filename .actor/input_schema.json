@@ -1,0 +1,45 @@
+{
+  "title": "B2B Website Contacts Crawler Input",
+  "description": "Provide up to 500 website URLs to crawl homepage plus Contact, About, and Team pages for emails, phones, WhatsApp, Telegram, and social links.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of company or storefront URLs to enrich (http/https or bare domain).",
+      "editor": "stringList",
+      "prefill": [
+        "https://apify.com"
+      ],
+      "maxItems": 500
+    },
+    "maxPagesPerSite": {
+      "title": "Max Pages Per Website",
+      "type": "integer",
+      "description": "Maximum pages to crawl per site including the homepage (e.g., 4 = homepage + 3 contact/about/team pages).",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "Maximum time in milliseconds to wait for each page response.",
+      "default": 15000,
+      "minimum": 2000,
+      "maximum": 60000
+    },
+    "requestDelayMs": {
+      "title": "Delay Between Requests (ms)",
+      "type": "integer",
+      "description": "Polite pause in milliseconds between HTTP requests.",
+      "default": 200,
+      "minimum": 0,
+      "maximum": 5000
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "b2b-website-contacts-crawler",
+  "version": "1.0.0",
+  "description": "Lightweight HTTP-only deep B2B website contact, email, phone, WhatsApp, and social crawler (Pay-Per-Event ready).",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/test_crawler.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}
